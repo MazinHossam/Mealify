@@ -1,0 +1,203 @@
+.card {
+    text-align: center;
+    box-shadow: 3px 3px 15px 0px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    position: relative;
+    transition: all 500ms ease;
+
+
+
+}
+.cards {
+ 
+    flex-direction: row;
+    /* gap: 50px; */
+
+}
+
+@media (max-width: 992px) {
+  .Home .contanir {
+    padding-top: 15%;
+    flex-direction: column; /* يخلي الصورة تنزل تحت النص */
+    text-align: center;
+  }
+
+  .home-content {
+    width: 80%;
+  }
+
+  .home-content h2 {
+    font-size: 45px;
+  }
+
+  .home-content p {
+    font-size: 16px;
+  }
+
+  .move {
+    width: 70%;
+    margin-top: 40px;
+  }
+
+  .buttom-home {
+    justify-content: center;
+  }
+}
+
+/* الأجهزة الصغيرة (موبايلات كبيرة) */
+@media (max-width: 768px) {
+  .Home {
+    padding-top: 100px;
+    padding-bottom: 40px;
+  }
+
+  .home-content {
+    width: 90%;
+  }
+
+  .home-content h2 {
+    font-size: 32px;
+    line-height: 1.3;
+  }
+
+  .home-content p {
+    font-size: 15px;
+  }
+
+  .buttom-home {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .move {
+    width: 80%;
+    margin-top: 25px;
+  }
+
+  .icon {
+    margin-right: 0;
+  }
+
+  .video {
+    font-size: 14px;
+  }
+}
+
+/* الموبايلات الصغيرة جدًا */
+@media (max-width: 480px) {
+  .home-content h2 {
+    font-size: 26px;
+  }
+
+  .home-content p {
+    font-size: 14px;
+  }
+
+  .move {
+    width: 100%;
+  }
+
+  .buttom-home button {
+    padding: 8px 20px;
+    margin-right: 0;
+  }
+}
+
+
+@media (max-width: 768px) {
+  .contanir {
+    flex-direction: column; /* يخلي الصورة تنزل تحت النص */
+    text-align: center;
+  }
+
+  .home-content h2 {
+    font-size: 28px;
+  }
+
+  .buttom-home {
+    flex-direction: column;
+  }
+
+  .move {
+    width: 300px;
+    margin-top: 30px;
+  }
+}
+
+@media (max-width: 480px) {
+  .home-content h2 {
+    font-size: 24px;
+  }
+
+  .home-content p {
+    font-size: 14px;
+  }
+
+  .move {
+    width: 250px;
+  }
+}
+
+
+
+
+    @media screen and (max-width:1024px) {
+        .card {
+
+            width: 100%;
+        }
+        .cards {
+     
+            flex-direction: column;
+            gap: 50px;
+        
+        }
+      .card .layer {
+    position: absolute;
+    left: 0px;
+           top: 50%;
+}
+        .social ul {
+            
+                  gap: 41px;
+        margin: auto;
+        }
+        .Subscribe {
+            width: 45%;
+
+        }
+        .social {
+         width: 50%;
+    
+        }
+        .address, .email, .phone, .opening-hours {
+            width: 45%;
+        }
+    }
+    @media screen and (max-width:720px) {
+
+       .card .layer {
+    position: absolute;
+    left: 0px;
+           top: 50%;
+}
+            .social ul {
+                    gap: 41px;
+        margin: auto;
+            }
+            footer .contanir {
+                gap: 70px;
+            }
+            .Subscribe {
+                width: 100%;
+ 
+            }
+            .social {
+             width: 100%;
+           text-align: center;
+        
+            }
+            .address, .email, .phone, .opening-hours {
+                width: 100%;
+            }
+        }
